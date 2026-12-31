@@ -1,0 +1,388 @@
+{
+ "schemaVersion": "6.0.0",
+ "purpose": "内容の意味関係を分類し、Brand Kit のサンプルスライドを選ぶ手がかりと、サンプルがない場合の基本形を示す。ブランド固有の色・形・座標は持たない。",
+ "rules": [
+  "項目数ではなく意味関係で分類する。relationEvidence（原文上の根拠）を記録してから選ぶ。",
+  "positiveEvidenceRequired=true の分類は、原文に積極的な根拠がある場合だけ使う。",
+  "typicalSampleCues はサンプルのノート・タイトル・構成と照合する手がかりであり、テンプレートの実際のサンプルを優先する。",
+  "visualGrammar はサンプルがない場合の基本形。形・色・線は Brand Profile の規則で描く。"
+ ],
+ "relations": {
+  "PEER_SET": {
+   "meaning": "独立・同格の項目の列挙（種類、役割、機能、製品など）",
+   "signals": [
+    "原文が独立した選択肢・カテゴリ・役割として示している",
+    "どの項目も他の原因・前提・段階・親・成果ではない"
+   ],
+   "positiveEvidenceRequired": true,
+   "notAValidReason": [
+    "強い関係が見つからなかった",
+    "項目数がカードに合う",
+    "サンプルにカードがある"
+   ],
+   "typicalSampleCues": [
+    "カード",
+    "グリッド",
+    "3カラム",
+    "一覧",
+    "箇条書き",
+    "見出し付き説明"
+   ],
+   "visualGrammar": "同格要素は原則として一貫した大きさ・間隔で並べる。構成比・数量・情報量・意味やブランドに根拠がある大きさの違いは許容し、根拠のない差を暗示しない。カード・枠なし配置・区切り線のうち、サンプルで使われる表現を選ぶ。"
+  },
+  "KEY_VALUE": {
+   "meaning": "項目名と内容の対（概要、基本情報、仕様）",
+   "signals": [
+    "項目名：内容 の形",
+    "概要",
+    "基本情報",
+    "スペック"
+   ],
+   "typicalSampleCues": [
+    "概要",
+    "キー・バリュー",
+    "基本情報",
+    "用語集"
+   ],
+   "visualGrammar": "左に項目名、右に内容の行を並べ、行間を区切る。"
+  },
+  "COMPARISON_OR_MATRIX": {
+   "meaning": "複数の選択肢を共通の軸で比較",
+   "signals": [
+    "比較",
+    "A案/B案",
+    "メリット/デメリット",
+    "表",
+    "評価軸"
+   ],
+   "typicalSampleCues": [
+    "比較",
+    "比較表",
+    "選択肢",
+    "メリット／注意点",
+    "おすすめ"
+   ],
+   "visualGrammar": "共通の軸（行）× 選択肢（列）。推奨がある場合だけ推奨列を強調する。"
+  },
+  "CONTRAST_BEFORE_AFTER": {
+   "meaning": "2つの状態の対比、変化の前後",
+   "signals": [
+    "Before/After",
+    "従来/これから",
+    "現状/目指す姿",
+    "しかし",
+    "一方"
+   ],
+   "typicalSampleCues": [
+    "ビフォーアフター",
+    "従来 → これから",
+    "比較"
+   ],
+   "visualGrammar": "左に現状、右に目指す姿、間に変化の方向を示す矢印。1対1の対応があれば行で対応させる。"
+  },
+  "TRANSFORMATION": {
+   "meaning": "現状 → 打ち手 → 目指す姿",
+   "signals": [
+    "課題",
+    "施策",
+    "解決",
+    "移行",
+    "変革"
+   ],
+   "typicalSampleCues": [
+    "課題提起",
+    "ビフォーアフター",
+    "プロセス"
+   ],
+   "visualGrammar": "現状と目指す姿の間に、打ち手をまとめた枠を置き、左右の矢印で方向を示す。"
+  },
+  "SEQUENCE_PROCESS": {
+   "meaning": "順序のある手順・工程",
+   "signals": [
+    "ステップ",
+    "手順",
+    "まず/次に",
+    "工程",
+    "流れ"
+   ],
+   "typicalSampleCues": [
+    "プロセス",
+    "手順",
+    "ステップ",
+    "流れ",
+    "現在地"
+   ],
+   "visualGrammar": "左→右（または上→下）にステップを並べ、間に遷移の矢印／シェブロンを置く。同格ステップは原則同じ形・大きさとし、数量・意味・情報量やブランドに根拠がある差は許容する。"
+  },
+  "STAGED_MATURITY": {
+   "meaning": "段階的な高度化・成熟度",
+   "signals": [
+    "レベル",
+    "成熟度",
+    "シンプル→高度",
+    "段階"
+   ],
+   "positiveEvidenceRequired": true,
+   "typicalSampleCues": [
+    "スペクトラム",
+    "レベル",
+    "3ステップ"
+   ],
+   "visualGrammar": "段階が上がることを高さ・位置で示す。並列の到達状態に装飾目的で階段を使わない。"
+  },
+  "CAUSE_EFFECT": {
+   "meaning": "原因 → 結果、根拠 → 示唆",
+   "signals": [
+    "なぜなら",
+    "その結果",
+    "だから",
+    "原因",
+    "教訓"
+   ],
+   "typicalSampleCues": [
+    "方程式",
+    "プロセス"
+   ],
+   "visualGrammar": "原因・仕組み・結果を方向のある流れで示す。同格カードだけで表さない。"
+  },
+  "EQUATION_COMBINATION": {
+   "meaning": "要素の組み合わせで価値が生まれる",
+   "signals": [
+    "A × B",
+    "A + B",
+    "組み合わせ",
+    "掛け合わせ"
+   ],
+   "typicalSampleCues": [
+    "方程式",
+    "A × B = C"
+   ],
+   "visualGrammar": "要素を演算子（×、＋、＝、→）でつなぎ、結果を強調する。"
+  },
+  "CONVERGENCE": {
+   "meaning": "複数の施策・要素が一つの成果へ収束",
+   "signals": [
+    "複数の取り組みが",
+    "統合して",
+    "共通の成果"
+   ],
+   "typicalSampleCues": [
+    "レイヤー構成",
+    "関係図"
+   ],
+   "visualGrammar": "複数の要素から一つの成果へ向かう経路を1つにまとめて示す。独立した矢印が別々の成果に見えないようにする。"
+  },
+  "HIERARCHY_LAYERS": {
+   "meaning": "階層・レイヤー・基盤",
+   "signals": [
+    "層",
+    "基盤",
+    "上位/下位",
+    "アーキテクチャ",
+    "横断"
+   ],
+   "typicalSampleCues": [
+    "レイヤー構成",
+    "アーキテクチャ",
+    "体制図"
+   ],
+   "visualGrammar": "層を上下に積み、横断要素は縦の帯で示す。"
+  },
+  "ORGANIZATION": {
+   "meaning": "組織・体制・役割分担",
+   "signals": [
+    "体制",
+    "チーム",
+    "リーダー",
+    "担当"
+   ],
+   "typicalSampleCues": [
+    "体制図"
+   ],
+   "visualGrammar": "上位から下位へツリー状に配置し、線でつなぐ。"
+  },
+  "HUB_AND_SPOKE": {
+   "meaning": "中心と周辺要素の関係",
+   "signals": [
+    "中心",
+    "連携",
+    "関連するサービス",
+    "エコシステム"
+   ],
+   "typicalSampleCues": [
+    "関係図",
+    "ハブ＆スポーク"
+   ],
+   "visualGrammar": "中心要素を置き、周辺要素を放射状に配置して線でつなぐ。"
+  },
+  "SYSTEM_FLOW": {
+   "meaning": "システム・データの連携の流れ",
+   "signals": [
+    "連携",
+    "API",
+    "データの流れ",
+    "ユーザー → アプリ → データ"
+   ],
+   "typicalSampleCues": [
+    "システム連携フロー"
+   ],
+   "visualGrammar": "左→右にノード（名称と、許可された場合のアイコン）を並べ、矢印で流れを示す。横断的な要素（認証等）は下部の帯で示す。"
+  },
+  "TIME_SEQUENCE": {
+   "meaning": "日付・期間を持つ予定・ロードマップ",
+   "signals": [
+    "月",
+    "週",
+    "四半期",
+    "日付",
+    "期限",
+    "開始/終了"
+   ],
+   "positiveEvidenceRequired": true,
+   "phaseAloneIsInsufficient": true,
+   "typicalSampleCues": [
+    "ロードマップ",
+    "タイムテーブル",
+    "スケジュール"
+   ],
+   "visualGrammar": "時間軸ヘッダー＋行ごとの期間バー。バーの開始・終了・長さが情報を持つ場合だけ期間バーを使い、そうでなければ表（フェーズ × 項目）にする。"
+  },
+  "PHASE_WORKSTREAM_MATRIX": {
+   "meaning": "共通フェーズごとに各領域の活動を整理",
+   "signals": [
+    "フェーズごとに",
+    "各領域の役割",
+    "領域 × フェーズ"
+   ],
+   "positiveEvidenceRequired": true,
+   "typicalSampleCues": [
+    "比較表",
+    "表"
+   ],
+   "visualGrammar": "列=フェーズ、行=領域の表。全行が同じ期間を横断するだけのバーは使わない。"
+  },
+  "KEY_METRIC": {
+   "meaning": "数値の強調",
+   "signals": [
+    "%",
+    "倍",
+    "件",
+    "時間",
+    "KPI"
+   ],
+   "typicalSampleCues": [
+    "数字で見る",
+    "数字強調",
+    "グラフ"
+   ],
+   "visualGrammar": "最重要の数値を大きく、補足の数値を小さく並べる。出典を添える。"
+  },
+  "QUOTE_VOICE": {
+   "meaning": "引用・現場の声",
+   "signals": [
+    "コメント",
+    "声",
+    "インタビュー",
+    "引用"
+   ],
+   "typicalSampleCues": [
+    "現場の声",
+    "引用",
+    "吹き出し"
+   ],
+   "visualGrammar": "引用文を大きく、話者情報を小さく添える。"
+  },
+  "PROBLEM_LIST": {
+   "meaning": "課題・困りごとの提示",
+   "signals": [
+    "課題",
+    "困りごと",
+    "ペイン",
+    "こんなことありませんか"
+   ],
+   "typicalSampleCues": [
+    "課題提起"
+   ],
+   "visualGrammar": "課題を同じ形で並べ、解決への橋渡しの一文を添える。"
+  },
+  "CAUTION_TIPS": {
+   "meaning": "注意点と役立つ情報の対",
+   "signals": [
+    "注意",
+    "ハマりどころ",
+    "Tips",
+    "制限事項"
+   ],
+   "typicalSampleCues": [
+    "注意点と Tips"
+   ],
+   "visualGrammar": "左に注意点、右に Tips を分けて並べる。"
+  },
+  "STATUS_LIST": {
+   "meaning": "状態ラベル付きの一覧（提供状況、進捗など）",
+   "signals": [
+    "GA",
+    "Preview",
+    "提供状況",
+    "ステータス"
+   ],
+   "typicalSampleCues": [
+    "アップデート一覧",
+    "機能紹介"
+   ],
+   "visualGrammar": "各行に状態バッジ＋名称＋概要。バッジの色はノートの色の意味に従う。"
+  },
+  "PROCEDURE_WITH_SCREEN": {
+   "meaning": "画面付きの操作説明",
+   "signals": [
+    "操作",
+    "手順",
+    "画面",
+    "クリック"
+   ],
+   "typicalSampleCues": [
+    "手順解説",
+    "注釈付きスクリーンショット"
+   ],
+   "visualGrammar": "左に番号付き手順、右に画面。画面がない場合は原則使わない。ただし、ユーザーが後日の差し込みを明示した場合は既存の枠を優先し、必要な枠の追加は厳格モード OFF または適用対象外の場合に限る。差し込み待ちと表示する。"
+  },
+  "CODE_EXPLANATION": {
+   "meaning": "コードの解説",
+   "signals": [
+    "コード",
+    "数式",
+    "関数",
+    "スクリプト"
+   ],
+   "typicalSampleCues": [
+    "コード解説"
+   ],
+   "visualGrammar": "左に解説、右に等幅フォントのコードブロック。"
+  },
+  "SUMMARY": {
+   "meaning": "要点のまとめ",
+   "signals": [
+    "まとめ",
+    "要点",
+    "振り返り",
+    "Key Takeaways"
+   ],
+   "typicalSampleCues": [
+    "まとめ"
+   ],
+   "visualGrammar": "要点を少数に整理する。資料の目的が判断・行動を求め、入力に根拠のある次のアクションがある場合だけ、それを最後に示す。"
+  },
+  "REFERENCES": {
+   "meaning": "参考資料・出典の一覧",
+   "signals": [
+    "参考",
+    "出典",
+    "リンク"
+   ],
+   "typicalSampleCues": [
+    "参考資料"
+   ],
+   "visualGrammar": "番号＋タイトル＋提供元＋URL の一覧。"
+  }
+ }
+}

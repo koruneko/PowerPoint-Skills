@@ -1,0 +1,132 @@
+{
+ "schemaVersion": "7.1.0",
+ "purpose": "Phase 1 で作る内部用 Brand Profile の雛形。値は実行時にサンプルまたはテーマ／マスター／レイアウトから読み取る。null は不明を表す。スライドやファイルとして出力しない。",
+ "workScope": "NEW | FULL_RESTRUCTURE | PARTIAL_EDIT | ASSET_CLEANUP | UNKNOWN",
+ "brandSource": {
+  "type": "BRAND_KIT | CURRENT_DECK_TEMPLATE | THEME_ONLY | UNKNOWN",
+  "brandKitName": "",
+  "strictMode": "ON | OFF | UNKNOWN | NOT_APPLICABLE",
+  "sampleSlidesReadable": "true | false | UNKNOWN",
+  "designBasis": "SAMPLES | THEME_LAYOUT | UNKNOWN"
+ },
+ "slides": [
+  {
+   "slideId": null,
+   "index": null,
+   "source": "CURRENT_DECK | BRAND_KIT | UNKNOWN",
+   "section": "",
+   "title": "",
+   "distinctiveContent": "",
+   "origin": "TEMPLATE_SOURCE | USER_EXISTING | GENERATED | UNKNOWN",
+   "originEvidence": [],
+   "class": "SAMPLE | STRUCTURAL | FIXED_CONTENT | REFERENCE | USER_CONTENT | UNKNOWN",
+   "workPermission": {
+    "edit": "ALLOWED | DENIED | UNKNOWN",
+    "delete": "ALLOWED | DENIED | UNKNOWN",
+    "evidence": ""
+   },
+   "keepInOutput": "YES | NO | UNKNOWN",
+   "purpose": "ノートの【】見出しや用途",
+   "semanticRelation": "assets/semantic-relations.json の分類名",
+   "itemCount": {
+    "sample": null,
+    "min": null,
+    "max": null
+   },
+   "density": "LIGHT | MEDIUM | HEAVY",
+   "hasImageSlot": null,
+   "hasIconSlot": null,
+   "iconSlotSizePt": null,
+   "hasSummaryBox": null,
+   "noteRules": []
+  }
+ ],
+ "design": {
+  "background": "",
+  "surface": {
+   "fill": "",
+   "line": "",
+   "lineWidthPt": null,
+   "corner": "SQUARE | ROUNDED",
+   "roundedUsage": "",
+   "effects": "NONE | ..."
+  },
+  "colors": {
+   "title": "",
+   "heading": "",
+   "body": "",
+   "muted": "",
+   "accents": [
+    {
+     "color": "",
+     "usage": "ノート・サンプルで確認した用途"
+    }
+   ],
+   "tableHeader": "",
+   "tableBody": ""
+  },
+  "shapes": {
+   "badge": "",
+   "pill": "",
+   "arrow": "",
+   "divider": "",
+   "gradientUsage": ""
+  },
+  "typography": {
+   "font": "",
+   "exceptions": [
+    {
+     "font": "",
+     "usage": ""
+    }
+   ],
+   "sizesPt": {
+    "title": null,
+    "heading": null,
+    "cardHeading": null,
+    "body": null,
+    "caption": null,
+    "metric": null
+   },
+   "minimumSizePt": null,
+   "bullets": "サンプルのリスト設定"
+  },
+  "spacing": {
+   "contentArea": {
+    "top": null,
+    "bottom": null,
+    "left": null,
+    "right": null
+   },
+   "gapPt": null,
+   "cardPaddingPt": null
+  }
+ },
+ "noteRules": [
+  "ノートから抜き出した用途・禁止事項・色の意味"
+ ],
+ "classifiedRules": [
+  {
+   "rule": "",
+   "scope": "",
+   "strength": "ENFORCED | BRAND_REQUIRED | RECOMMENDED | UNKNOWN",
+   "evidence": ""
+  }
+ ],
+ "iconIndex": [
+  {
+   "name": "",
+   "category": "",
+   "slideId": null,
+   "slide": null,
+   "slideLocator": {
+    "source": "CURRENT_DECK | BRAND_KIT | UNKNOWN",
+    "section": "",
+    "title": "",
+    "distinctiveContent": ""
+   },
+   "multicolor": null,
+   "isVector": null
+  }
+ ]
+}
